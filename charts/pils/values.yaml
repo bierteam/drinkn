@@ -1,6 +1,6 @@
 # Default values for drinkn.
 image:
-  tag: "sha-2b11288"
+  tag: "sha-7c355eb"
 
 replicas: "2"
 
