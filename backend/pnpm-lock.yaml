@@ -77,7 +77,7 @@ importers:
         version: 3.1.14
       pnpm:
         specifier: ^11.24.0
-        version: 11.28.13
+        version: 11.29.1
       rimraf:
         specifier: ^6.0.0
         version: 6.1.6
@@ -1387,6 +1387,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@15.0.10:
     resolution: {integrity: sha512-hl78sqljbrc9wePN2ymY7j+5MHz9cke4ts6N8mz319Iviiky46bDXhtP1mInQgxegnnF87aINzYCv+JKpPxA2Q==}
@@ -1990,8 +1991,8 @@ packages:
     resolution: {integrity: sha512-HRDzbaKjC+AOWVXxAU/x54COGeIv9eb+6CkDSQoNTt4XyWoIJvuPsXizxu/Fr23EiekbtZwmh1IcIG/l/a10GQ==}
     engines: {node: '>=8'}
 
-  pnpm@11.28.13:
-    resolution: {integrity: sha512-1cqpzc1gZ6wpAvn0TaoAsSiKc7q/Hpj083Wzp1g7GJS01J91J9qPXhUwGYuxDgOtujIaHwFUKdwpRs6KepqMZQ==}
+  pnpm@11.29.1:
+    resolution: {integrity: sha512-wTrf2/a6mt25cUyk3JU4gZ1JwW7T8UL/HVCcJZ34JTePaISqbGc7DGfe1dCOfKXgUjk6TWOPcu85gUcpiYNscw==}
     engines: {node: '>=22.13'}
     hasBin: true
 
@@ -4543,7 +4544,7 @@ snapshots:
     dependencies:
       find-up: 4.1.0
 
-  pnpm@11.28.13: {}
+  pnpm@11.29.1: {}
 
   prelude-ls@1.2.1: {}
 
